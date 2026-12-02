@@ -7,7 +7,7 @@ app = Flask(__name__)
 def home():
     return jsonify({
         "message": "Welcome to SecureCloud",
-        "status": "running"
+        "status": "stopped"
     })
 
 
